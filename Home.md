@@ -4,4 +4,4 @@ Things are bit sparse right now.
 
 #####Contents
 
-* [Merging Capabilities](../Merging-Capabilities)
+* [Merging Capabilities](Merging-Capabilities)
